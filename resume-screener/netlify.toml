@@ -1,0 +1,8 @@
+[build]
+  publish = "frontend"
+  functions = "backend"
+
+[[redirects]]
+  from = "/api/*"
+  to = "/.netlify/functions/handler/:splat"
+  status = 200
