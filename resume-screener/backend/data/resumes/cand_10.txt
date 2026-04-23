@@ -1,0 +1,7 @@
+Jyoti Menon
+
+Experience:
+- Machine Learning Researcher (2022-Present). Publishing papers on Large Language Models and fine-tuning techniques. Building POCs with PyTorch and HuggingFace.
+
+Skills: PyTorch, HuggingFace, Python, NLP.
+Education: MS Data Science.

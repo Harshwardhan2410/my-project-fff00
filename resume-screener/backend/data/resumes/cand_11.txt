@@ -1,0 +1,8 @@
+Aarav Patel
+
+Experience:
+- Senior Frontend Engineer at Flipkart, Bangalore (2019-Present). Led the migration of the core mobile web app to React and Next.js, improving Core Web Vitals by 30%.
+- Software Engineer at TCS, Pune (2016-2019). Developed enterprise web solutions using Vue.js and Java.
+
+Skills: React, Next.js, Redux, TailwindCSS, JavaScript, TypeScript.
+Education: B.Tech in Computer Science, IIT Bombay.

@@ -1,0 +1,8 @@
+Rahul Verma
+
+Experience:
+- Machine Learning Engineer at Ola Cabs, Bangalore (2021-Present). Designed and deployed pricing models using PyTorch. Productionized models using FastAPI, Docker, and Kubernetes.
+- Data Analyst at Mu Sigma (2018-2021). Performed large-scale data analysis and visualization.
+
+Skills: Python, PyTorch, TensorFlow, FastAPI, Docker, Kubernetes, LLMs.
+Education: M.Tech in Artificial Intelligence, IIIT Hyderabad.

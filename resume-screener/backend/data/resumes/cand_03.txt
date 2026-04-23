@@ -1,0 +1,8 @@
+Kabir Chopra
+
+Experience:
+- Senior ML Engineer at AI-Startup (2020-Present). Deployed GenAI models using PyTorch and FastAPI. Handled model inference scaling with Docker/Kubernetes.
+- Data Scientist at DataCo (2017-2020). Built predictive models for churn.
+
+Skills: Python, PyTorch, LLMs, Docker, FastAPI, SQL.
+Education: PhD Machine Learning.

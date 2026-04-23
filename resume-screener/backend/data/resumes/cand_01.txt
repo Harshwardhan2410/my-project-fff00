@@ -1,0 +1,8 @@
+Aditi Sharma
+
+Experience:
+- Senior React Developer at TechCorp (2018-Present). Built a highly scalable internal dashboard using Next.js and TailwindCSS. Improved load times by 40%.
+- Web Developer at WebSolutions (2015-2018). HTML/JS/CSS heavy projects.
+
+Skills: React, Next.js, JavaScript, TypeScript, CSS, UX Design.
+Education: BS Computer Science, State University.

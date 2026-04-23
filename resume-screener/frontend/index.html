@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nexus | AI Resume Intelligence</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <div class="app-container">
+        <!-- Sidebar -->
+        <nav class="sidebar glass-panel">
+            <div class="logo">
+                <div class="logo-icon"></div>
+                <h1>Nexus<span>.ai</span></h1>
+            </div>
+
+            <div class="menu-section">
+                <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 16px;">
+                    <h3>ROLES REQUISITIONS</h3>
+                    <button id="open-add-role-btn" class="icon-btn" title="Add New Role">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <line x1="12" y1="5" x2="12" y2="19"></line>
+                            <line x1="5" y1="12" x2="19" y2="12"></line>
+                        </svg>
+                    </button>
+                </div>
+                <ul id="roles-list" class="nav-list">
+                    <li>
+                        <div class="skeleton-nav"></div>
+                    </li>
+                    <li>
+                        <div class="skeleton-nav"></div>
+                    </li>
+                </ul>
+            </div>
+
+            <button id="run-analysis-btn" class="primary-btn glow-effect">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                    stroke-linecap="round" stroke-linejoin="round">
+                    <polygon points="5 3 19 12 5 21 5 3"></polygon>
+                </svg>
+                Assess All Candidates
+            </button>
+        </nav>
+
+        <!-- Main Content -->
+        <main class="content-area">
+            <header class="topbar glass-panel">
+                <div class="title-area">
+                    <h2 id="current-view-title" class="gradient-text">Select a Role</h2>
+                    <p id="current-view-subtitle">Click on a role in the sidebar to view candidate rankings or click
+                        Assess All.</p>
+                </div>
+                <!-- Status indicator -->
+                <div class="status-indicator">
+                    <span class="pulse-dot"></span>
+                    <span id="api-status">System Ready</span>
+                </div>
+            </header>
+
+            <div class="dashboard-grid">
+                <!-- Candidate List Column -->
+                <div class="candidates-column glass-panel">
+                    <div class="panel-header">
+                        <div style="display: flex; align-items: center; gap: 8px;">
+                            <h3>Candidate Pool</h3>
+                            <span class="badge" id="cand-count">0</span>
+                        </div>
+                        <button id="open-add-cand-btn" class="secondary-btn">
+                            + Add Candidate
+                        </button>
+                    </div>
+                    <div class="list-container" id="candidates-grid">
+                        <div class="skeleton-cand"></div>
+                        <div class="skeleton-cand"></div>
+                    </div>
+                </div>
+
+                <!-- Scorecard Column -->
+                <div class="scorecard-column glass-panel" id="scorecard-view" style="display: none;">
+                    <div class="scorecard-header">
+                        <div class="cand-info">
+                            <h2 id="sc-name">Candidate Name</h2>
+                            <p id="sc-role">Target Role</p>
+                        </div>
+                        <div class="match-dial">
+                            <svg viewBox="0 0 36 36" class="circular-chart">
+                                <path class="circle-bg"
+                                    d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831" />
+                                <path class="circle" id="overall-match-circle" stroke-dasharray="0, 100"
+                                    d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831" />
+                                <text x="18" y="20.35" class="percentage" id="sc-overall">0%</text>
+                            </svg>
+                            <span class="match-label">Overall Match</span>
+                        </div>
+                    </div>
+
+                    <div class="recommendation-banner" id="sc-rec">Recommendation</div>
+
+                    <div class="metrics-grid">
+                        <div class="metric-card">
+                            <div class="metric-top">
+                                <h4>Technical Skills</h4>
+                                <span class="metric-score" id="m-tech-score">0/100</span>
+                            </div>
+                            <div class="progress-bar">
+                                <div class="progress-fill tech-fill" id="m-tech-fill"></div>
+                            </div>
+                            <p class="metric-reasoning" id="m-tech-reason">Analyzing...</p>
+                        </div>
+
+                        <div class="metric-card">
+                            <div class="metric-top">
+                                <h4>Experience Alignment</h4>
+                                <span class="metric-score" id="m-exp-score">0/100</span>
+                            </div>
+                            <div class="progress-bar">
+                                <div class="progress-fill exp-fill" id="m-exp-fill"></div>
+                            </div>
+                            <p class="metric-reasoning" id="m-exp-reason">Analyzing...</p>
+                        </div>
+
+                        <div class="metric-card">
+                            <div class="metric-top">
+                                <h4>Cultural & Domain Fit</h4>
+                                <span class="metric-score" id="m-dom-score">0/100</span>
+                            </div>
+                            <div class="progress-bar">
+                                <div class="progress-fill dom-fill" id="m-dom-fill"></div>
+                            </div>
+                            <p class="metric-reasoning" id="m-dom-reason">Analyzing...</p>
+                        </div>
+                    </div>
+
+                    <div class="ai-summary">
+                        <h3>AI Synthesis ✦</h3>
+                        <p id="sc-summary">The AI model's synthesis will appear here once evaluation is complete...</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Loading Overlay -->
+            <div class="loading-overlay" id="loading-overlay" style="display: none;">
+                <div class="spinner"></div>
+                <h3 class="gradient-text" style="font-size: 24px;">AI is assessing candidates...</h3>
+                <p style="color: var(--text-secondary); margin-top: 8px;">Generating multi-dimensional scorecards for
+                    all pairwise matches.</p>
+                <div class="loading-progress">
+                    <div class="loading-fill" id="loading-fill"></div>
+                </div>
+            </div>
+
+        </main>
+    </div>
+
+    <!-- Modals -->
+    <div class="modal-overlay" id="role-modal" style="display: none;">
+        <div class="modal glass-panel">
+            <div class="modal-header">
+                <h2>Add New Role</h2>
+                <button class="close-btn"
+                    onclick="document.getElementById('role-modal').style.display='none'">&times;</button>
+            </div>
+            <div class="modal-body">
+                <div class="form-group">
+                    <label>Role Title</label>
+                    <input type="text" id="new-role-title" placeholder="e.g. Senior Backend Engineer"
+                        class="form-input">
+                </div>
+                <div class="form-group">
+                    <label>Job Description</label>
+                    <textarea id="new-role-desc" rows="6" placeholder="Paste the full job description here..."
+                        class="form-input"></textarea>
+                </div>
+                <button id="submit-role-btn" class="primary-btn" style="width: 100%; margin-top: 16px;">Save
+                    Role</button>
+            </div>
+        </div>
+    </div>
+
+    <div class="modal-overlay" id="cand-modal" style="display: none;">
+        <div class="modal glass-panel">
+            <div class="modal-header">
+                <h2>Add Candidate Resume</h2>
+                <button class="close-btn"
+                    onclick="document.getElementById('cand-modal').style.display='none'">&times;</button>
+            </div>
+            <div class="modal-body">
+                <div class="form-group">
+                    <label>Candidate Name</label>
+                    <input type="text" id="new-cand-name" placeholder="e.g. John Doe" class="form-input">
+                </div>
+                <div class="form-group">
+                    <label>Resume Content</label>
+                    <textarea id="new-cand-text" rows="8" placeholder="Paste candidate's resume text..."
+                        class="form-input"></textarea>
+                </div>
+                <button id="submit-cand-btn" class="primary-btn" style="width: 100%; margin-top: 16px;">Add
+                    Candidate</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,7 @@
+Arjun Iyer
+
+Experience:
+- Frontend Engineer at StartupX (2021-Present). React and Vue developer. Worked on building consumer facing mobile-responsive web apps.
+- Junior Web Dev (2020-2021).
+
+Skills: JavaScript, Vue.js, React, HTML, CSS.

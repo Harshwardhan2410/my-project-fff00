@@ -1,0 +1,3 @@
+Title: Senior Frontend Engineer
+
+We are looking for a Senior Frontend Engineer to build high-performance, beautiful user interfaces. You should have deep expertise in React, Next.js, and modern CSS (Tailwind, Vanilla CSS). Strong focus on accessibility and web performance is required. 5+ years of experience expected.

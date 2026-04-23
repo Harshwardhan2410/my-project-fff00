@@ -1,0 +1,8 @@
+Vikram Singh
+
+Experience:
+- Senior Backend Engineer at Paytm, Noida (2016-Present). Built highly scalable payment APIs handling millions of transactions daily using Node.js and Go.
+- Software Developer at Cognizant, Chennai (2013-2016). Developed scalable microservices.
+
+Skills: Node.js, Go, PostgreSQL, Redis, Kafka, AWS.
+Education: B.E. in Information Technology, BITS Pilani.

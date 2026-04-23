@@ -1,0 +1,6 @@
+Gaurav Mistry
+
+Experience:
+- Backend Developer at BankCorp (2014-Present). Writing enterprise Java applications, managing Oracle databases.
+
+Skills: Java, Spring Boot, Oracle, SQL, Git.

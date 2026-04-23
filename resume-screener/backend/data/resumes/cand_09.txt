@@ -1,0 +1,7 @@
+Ishaan Kapoor
+
+Experience:
+- Technical Program Manager (2016-Present). Overseeing massive cross-functional engineering programs. Strong understanding of distributed systems.
+- Systems Engineer (2010-2016).
+
+Skills: Program Management, Distributed Systems, C++, AWS.

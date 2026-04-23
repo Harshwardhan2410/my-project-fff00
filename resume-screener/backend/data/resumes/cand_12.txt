@@ -1,0 +1,8 @@
+Priya Sharma
+
+Experience:
+- Product Manager at Zomato, Gurgaon (2020-Present). Managed the launch of a new subscription model leading to a 15% increase in user retention. Worked closely with engineering on API integrations.
+- Business Analyst at Wipro (2017-2020). Gathered requirements for B2B SaaS products.
+
+Skills: Product Strategy, Agile, Jira, A/B Testing, SQL, Python.
+Education: MBA from IIM Ahmedabad.

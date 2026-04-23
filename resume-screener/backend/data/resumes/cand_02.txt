@@ -1,0 +1,8 @@
+Rohan Desai
+
+Experience:
+- Product Manager at SaaS Inc (2019-Present). Led the launch of 3 major features resulting in $2M ARR lift. Authored detailed PRDs.
+- Software Engineer at SaaS Inc (2016-2019). Transitioned to PM after understanding the technical stack deeply.
+
+Skills: Product Strategy, Agile, Jira, Technical Writing, Python.
+Education: MS Computer Science.

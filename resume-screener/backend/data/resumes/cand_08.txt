@@ -1,0 +1,7 @@
+Harini Rao
+
+Experience:
+- Data Analyst (2019-Present). Creating dashboards in Tableau, writing complex SQL queries to find business insights.
+- Business Analyst (2017-2019).
+
+Skills: SQL, Tableau, Python (Pandas), Excel.
